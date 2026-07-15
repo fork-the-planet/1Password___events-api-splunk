@@ -1,6 +1,6 @@
 module go.1password.io/eventsapi-splunk
 
-go 1.24.11
+go 1.25.0
 
 require (
 	github.com/BurntSushi/toml v0.3.1
@@ -11,5 +11,5 @@ require (
 
 require (
 	github.com/hashicorp/go-cleanhttp v0.5.2 // indirect
-	golang.org/x/crypto v0.19.0 // indirect
+	golang.org/x/crypto v0.52.0 // indirect
 )
